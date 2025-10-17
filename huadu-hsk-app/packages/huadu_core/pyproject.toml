@@ -1,0 +1,10 @@
+[project]
+name = "huadu-core"
+version = "0.1.0"
+description = "Core feature extraction and scoring engine for Huadu Chinese Reading App"
+authors = [{ name = "Andy / Huadu Project", email = "dev@placeholder.com" }]
+dependencies = ["jieba","numpy","pandas","scikit-learn","xgboost"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"

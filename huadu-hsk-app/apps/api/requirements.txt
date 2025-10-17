@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+jieba
+numpy
+pandas
+xgboost
+scikit-learn
